@@ -1,0 +1,58 @@
+.login-layout .form-content {
+    max-width: 410px;
+}
+
+.login-layout .form-intro {
+    margin-bottom: 30px;
+}
+
+.login-layout .field {
+    margin-bottom: 21px;
+}
+
+.login-layout .field input {
+    min-height: 51px;
+}
+
+.login-layout .message-info {
+    border: 1px solid rgba(214, 180, 92, 0.35);
+    background: rgba(214, 180, 92, 0.12);
+    color: var(--ink);
+}
+
+.login-layout .message-error ul {
+    margin-top: 0;
+}
+
+.login-layout .label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+
+.login-layout .label-row label {
+    margin: 0;
+}
+
+.login-layout .forgot-link {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration-color: var(--gold);
+    text-underline-offset: 3px;
+}
+
+.login-layout .forgot-link:hover {
+    color: var(--ink);
+}
+
+.login-layout .submit-button {
+    min-height: 52px;
+    margin-top: 11px;
+}
+
+.login-layout .sign-in-prompt {
+    margin-top: 28px;
+}

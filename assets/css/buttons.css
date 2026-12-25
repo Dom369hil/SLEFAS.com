@@ -1,0 +1,196 @@
+:root {
+    --slefas-button-height: 44px;
+    --slefas-button-radius: 10px;
+}
+
+body .primary-button,
+body .secondary-button,
+body .submit-button,
+body .profile-submit-button,
+body .filter-submit,
+body .range-submit,
+body .preview-button,
+body .export-button,
+body .statistical-export-button,
+body .notification-button-secondary,
+body .notification-action-button,
+body .notification-delete-button,
+body button:not(.icon-button):not(.visibility-toggle):not(.password-visibility) {
+    appearance: none;
+    min-height: var(--slefas-button-height);
+    border-radius: var(--slefas-button-radius);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease, opacity 150ms ease;
+}
+
+body .primary-button,
+body .submit-button,
+body .profile-submit-button {
+    border: 1px solid var(--gold, #d6b45c);
+    background: var(--gold, #d6b45c);
+    color: #24221c;
+}
+
+body .primary-button:hover:not(:disabled),
+body .submit-button:hover:not(:disabled),
+body .profile-submit-button:hover:not(:disabled) {
+    border-color: var(--gold-hover, #e3c574);
+    background: var(--gold-hover, #e3c574);
+    transform: translateY(-1px);
+}
+
+body .secondary-button,
+body .filter-submit:not(.primary-button),
+body .range-submit,
+body .preview-button,
+body .notification-button-secondary,
+body .notification-action-button {
+    border: 1px solid var(--border, #dedbd2);
+    background: var(--card, #fff);
+    color: var(--secondary, #65645f);
+}
+
+body .secondary-button:hover:not(:disabled),
+body .filter-submit:not(.primary-button):hover:not(:disabled),
+body .range-submit:hover:not(:disabled),
+body .preview-button:hover:not(:disabled),
+body .notification-button-secondary:hover:not(:disabled),
+body .notification-action-button:hover:not(:disabled) {
+    border-color: var(--gold, #d6b45c);
+    background: var(--gold-pale, #f7efd9);
+    color: var(--text, #24221c);
+    transform: translateY(-1px);
+}
+
+body .submit-button {
+    width: 100%;
+    justify-content: space-between;
+    padding: 0 17px;
+}
+
+body .profile-submit-button {
+    padding: 0 16px;
+}
+
+body .notification-delete-button {
+    width: var(--slefas-button-height);
+    padding: 0;
+    border: 1px solid #d98c80;
+    background: #fff4f2;
+    color: #9f3d32;
+}
+
+body .notification-delete-button:hover:not(:disabled) {
+    border-color: #b95a4f;
+    background: #fbe4e0;
+    transform: translateY(-1px);
+}
+
+body .page-button {
+    min-width: var(--slefas-button-height);
+    min-height: var(--slefas-button-height);
+    border: 1px solid var(--border, #dedbd2);
+    border-radius: var(--slefas-button-radius);
+    background: var(--card, #fff);
+    color: var(--secondary, #65645f);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+body .page-button:hover:not(.page-disabled):not(.page-active) {
+    border-color: var(--gold, #d6b45c);
+    background: var(--gold-pale, #f7efd9);
+}
+
+body .page-button.page-active {
+    border-color: var(--gold, #d6b45c);
+    background: var(--gold, #d6b45c);
+    color: #24221c;
+}
+
+body .primary-button:disabled,
+body .secondary-button:disabled,
+body .submit-button:disabled,
+body .profile-submit-button:disabled,
+body .filter-submit:disabled,
+body .range-submit:disabled,
+body .preview-button:disabled,
+body .export-button:disabled,
+body .statistical-export-button:disabled,
+body .notification-button-secondary:disabled,
+body .notification-action-button:disabled,
+body .notification-delete-button:disabled,
+body button:disabled:not(.icon-button) {
+    cursor: wait;
+    opacity: 0.62;
+    transform: none;
+}
+
+body .primary-button:focus-visible,
+body .secondary-button:focus-visible,
+body .submit-button:focus-visible,
+body .profile-submit-button:focus-visible,
+body .filter-submit:focus-visible,
+body .range-submit:focus-visible,
+body .preview-button:focus-visible,
+body .export-button:focus-visible,
+body .statistical-export-button:focus-visible,
+body .notification-button-secondary:focus-visible,
+body .notification-action-button:focus-visible,
+body .notification-delete-button:focus-visible,
+body .page-button:focus-visible {
+    outline: 3px solid rgba(214, 180, 92, 0.55);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    body .filter-actions,
+    body .add-form-actions,
+    body .modal-actions,
+    body .budget-form-footer,
+    body .profile-form-actions,
+    body .reports-actions,
+    body .statistical-report-actions,
+    body .notification-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    body .filter-actions > .primary-button,
+    body .filter-actions > .secondary-button,
+    body .add-form-actions > .primary-button,
+    body .add-form-actions > .secondary-button,
+    body .modal-actions > .primary-button,
+    body .modal-actions > .secondary-button,
+    body .budget-form-footer > .primary-button,
+    body .budget-form-footer > .secondary-button,
+    body .profile-form-actions > .profile-submit-button,
+    body .reports-actions > .primary-button,
+    body .reports-actions > .secondary-button,
+    body .statistical-report-actions > .primary-button,
+    body .statistical-report-actions > .secondary-button,
+    body .notification-toolbar > .notification-button-secondary {
+        width: 100%;
+    }
+
+    body .primary-button,
+    body .secondary-button,
+    body .submit-button,
+    body .profile-submit-button,
+    body .filter-submit,
+    body .range-submit,
+    body .preview-button,
+    body .export-button,
+    body .statistical-export-button,
+    body .notification-button-secondary,
+    body .notification-action-button {
+        min-height: 46px;
+    }
+}

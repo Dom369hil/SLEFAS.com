@@ -1,0 +1,238 @@
+.expenditure-analysis-content {
+    max-width: 1540px;
+}
+
+.expenditure-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 16px;
+}
+
+.expenditure-summary-grid .summary-card {
+    min-height: 137px;
+}
+
+.expenditure-summary-grid .summary-value {
+    display: block;
+    margin-top: 15px;
+    font-family: "Sora", sans-serif;
+    font-size: clamp(20px, 2.2vw, 27px);
+    line-height: 1.2;
+}
+
+.expenditure-summary-grid .expenditure-item-name {
+    overflow: hidden;
+    font-size: clamp(15px, 1.6vw, 20px);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.expenditure-summary-grid .summary-footnote {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.expenditure-summary-grid .summary-card-navy .summary-footnote {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.expenditure-chart-panel,
+.expenditure-table-panel {
+    margin-bottom: 15px;
+}
+
+.expenditure-chart-panel {
+    min-width: 0;
+    padding: 21px;
+}
+
+.expenditure-chart-panel .section-heading h2,
+.expenditure-table-heading h2 {
+    margin: 0;
+    color: var(--text);
+    font-family: "Sora", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.expenditure-chart-subtitle,
+.expenditure-table-subtitle {
+    max-width: 690px;
+    margin: 7px 0 0;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.expenditure-chart-period,
+.expenditure-table-count {
+    display: inline-flex;
+    min-height: 28px;
+    align-items: center;
+    padding: 0 9px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.expenditure-chart-wrap {
+    position: relative;
+    width: 100%;
+    height: max(280px, min(440px, calc(var(--item-count, 10) * 40px)));
+    margin-top: 13px;
+}
+
+.expenditure-chart-wrap canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.expenditure-empty-state {
+    min-height: 230px;
+    padding: 20px;
+}
+
+.expenditure-empty-state small {
+    max-width: 420px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.expenditure-table-heading {
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.expenditure-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    scrollbar-color: var(--gold) var(--track);
+    scrollbar-width: thin;
+}
+
+.expenditure-analysis-table {
+    width: 100%;
+    min-width: 840px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.expenditure-analysis-table th,
+.expenditure-analysis-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 10px;
+}
+
+.expenditure-analysis-table th {
+    background: color-mix(in srgb, var(--card) 90%, var(--gold-pale));
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+}
+
+.expenditure-analysis-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.expenditure-analysis-table tbody tr:hover {
+    background: color-mix(in srgb, var(--card) 94%, var(--gold-pale));
+}
+
+.expenditure-analysis-table td {
+    color: var(--secondary);
+}
+
+.expenditure-analysis-table .numeric-cell {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.expenditure-analysis-table .expenditure-item-cell {
+    max-width: 360px;
+    color: var(--text);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.expenditure-analysis-table .expenditure-total-cell {
+    color: var(--text);
+    font-weight: 650;
+}
+
+.expenditure-rank {
+    display: inline-grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--gold-pale);
+    color: #947523;
+    font-size: 9px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+:root[data-theme="dark"] .expenditure-rank {
+    color: var(--gold-light);
+}
+
+.expenditure-privacy-note {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .expenditure-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .expenditure-summary-grid .summary-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 520px) {
+    .expenditure-summary-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .expenditure-summary-grid .summary-card:last-child {
+        grid-column: auto;
+    }
+
+    .expenditure-summary-grid .summary-card {
+        min-height: 122px;
+    }
+
+    .expenditure-chart-panel,
+    .expenditure-table-panel {
+        padding: 16px;
+    }
+
+    .expenditure-chart-panel .section-heading,
+    .expenditure-table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .expenditure-chart-wrap {
+        height: 300px;
+    }
+
+    .expenditure-analysis-table th,
+    .expenditure-analysis-table td {
+        padding: 12px;
+    }
+}

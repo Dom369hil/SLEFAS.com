@@ -1,0 +1,44 @@
+# Composer dependencies are reproducible from composer.json and composer.lock.
+/vendor/
+
+# Local environment and secret configuration.
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Private database backups and exported data.
+/database/backups/
+/backups/
+*.sql
+!database/slefas_schema.sql
+*.dump
+
+# Logs and temporary/runtime files.
+*.log
+/logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.phar
+*.zip
+
+# Private certificates and keys.
+*.pem
+*.key
+*.p12
+*.pfx
+
+# PHP and editor/cache files.
+.phpunit.result.cache
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Local test probes and generated test exports.
+.*-probe.php
+.test-*
+*.test.xlsx

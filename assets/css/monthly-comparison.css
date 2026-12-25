@@ -1,0 +1,263 @@
+.monthly-comparison-content {
+    max-width: 1540px;
+}
+
+.monthly-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 16px;
+}
+
+.monthly-summary-grid .summary-card {
+    min-height: 137px;
+}
+
+.monthly-summary-grid .summary-value {
+    display: block;
+    margin-top: 15px;
+    font-family: "Sora", sans-serif;
+    font-size: clamp(20px, 2.2vw, 27px);
+    line-height: 1.2;
+}
+
+.monthly-summary-grid .summary-footnote {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.monthly-summary-grid .summary-card-navy .summary-footnote {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.monthly-summary-grid .change-value {
+    font-size: clamp(24px, 2.5vw, 31px);
+}
+
+.change-increase {
+    color: var(--coral);
+}
+
+.change-decrease {
+    color: var(--green);
+}
+
+.change-steady {
+    color: var(--secondary);
+}
+
+.change-new {
+    color: #a8842b;
+}
+
+:root[data-theme="dark"] .change-new {
+    color: var(--gold-light);
+}
+
+.monthly-chart-panel,
+.monthly-table-panel {
+    margin-bottom: 15px;
+}
+
+.monthly-chart-panel {
+    min-width: 0;
+    padding: 21px;
+}
+
+.monthly-chart-heading,
+.monthly-table-heading {
+    align-items: flex-start;
+}
+
+.monthly-chart-heading h2,
+.monthly-table-heading h2 {
+    margin: 0;
+    color: var(--text);
+    font-family: "Sora", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.monthly-chart-subtitle,
+.monthly-table-subtitle {
+    max-width: 700px;
+    margin: 7px 0 0;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.monthly-chart-period,
+.monthly-table-count {
+    display: inline-flex;
+    min-height: 28px;
+    align-items: center;
+    padding: 0 9px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.monthly-chart-wrap {
+    position: relative;
+    height: 300px;
+    margin-top: 14px;
+}
+
+.monthly-chart-wrap canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.monthly-empty-state {
+    min-height: 230px;
+    padding: 20px;
+}
+
+.monthly-empty-state small {
+    max-width: 420px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.monthly-table-heading {
+    margin-bottom: 16px;
+}
+
+.monthly-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    scrollbar-color: var(--gold) var(--track);
+    scrollbar-width: thin;
+}
+
+.monthly-comparison-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.monthly-comparison-table th,
+.monthly-comparison-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--border);
+    font-size: 10px;
+}
+
+.monthly-comparison-table th {
+    background: color-mix(in srgb, var(--card) 90%, var(--gold-pale));
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+}
+
+.monthly-comparison-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.monthly-comparison-table tbody tr:hover {
+    background: color-mix(in srgb, var(--card) 94%, var(--gold-pale));
+}
+
+.monthly-comparison-table td {
+    color: var(--secondary);
+}
+
+.monthly-comparison-table .numeric-cell {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.monthly-comparison-table .monthly-name-cell {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.monthly-comparison-table .monthly-total-cell {
+    color: var(--text);
+    font-weight: 650;
+}
+
+.change-badge {
+    display: inline-flex;
+    min-width: 62px;
+    min-height: 25px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px;
+    border-radius: 8px;
+    background: var(--gold-pale);
+    font-size: 9px;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+.change-badge.change-increase {
+    background: var(--coral-pale);
+}
+
+.change-badge.change-decrease {
+    background: var(--green-pale);
+}
+
+.change-badge.change-steady {
+    background: var(--track);
+}
+
+.monthly-privacy-note {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .monthly-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .monthly-summary-grid .summary-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 520px) {
+    .monthly-summary-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .monthly-summary-grid .summary-card:last-child {
+        grid-column: auto;
+    }
+
+    .monthly-summary-grid .summary-card {
+        min-height: 122px;
+    }
+
+    .monthly-chart-panel,
+    .monthly-table-panel {
+        padding: 16px;
+    }
+
+    .monthly-chart-heading,
+    .monthly-table-heading {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .monthly-chart-wrap {
+        height: 250px;
+    }
+
+    .monthly-comparison-table th,
+    .monthly-comparison-table td {
+        padding: 12px;
+    }
+}

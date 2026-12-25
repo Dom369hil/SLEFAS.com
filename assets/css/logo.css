@@ -1,0 +1,62 @@
+html,
+body {
+    max-width: 100%;
+}
+
+body {
+    min-width: 0 !important;
+    overflow-x: hidden;
+}
+
+.slefas-logo {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    user-select: none;
+}
+
+.brand {
+    gap: 0;
+}
+
+.brand .slefas-logo {
+    width: 132px;
+}
+
+.welcome-panel .brand .slefas-logo {
+    width: 150px;
+}
+
+.mobile-brand {
+    gap: 0;
+}
+
+.mobile-brand .slefas-logo {
+    width: 122px;
+}
+
+.report-document-brand,
+.statistical-document-brand {
+    gap: 0;
+}
+
+.report-document-brand .slefas-logo,
+.statistical-document-brand .slefas-logo {
+    width: 120px;
+}
+
+@media (max-width: 650px) {
+    .brand .slefas-logo {
+        width: 124px;
+    }
+
+    .welcome-panel .brand .slefas-logo {
+        width: 138px;
+    }
+
+    .mobile-brand .slefas-logo {
+        width: 116px;
+    }
+}
